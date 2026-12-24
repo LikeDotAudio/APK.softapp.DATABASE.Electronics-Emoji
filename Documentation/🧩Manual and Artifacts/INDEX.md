@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — DATABASE.Electronics-Emoji |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.DATABASE.Electronics-Emoji — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — DATABASE.Electronics-Emoji |
 <!-- /wiki:index -->
