@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
+| [CHARACTER.md](CHARACTER.md) | DATABASE.Electronics-Emoji character |
 | [PRINCIPLES.md](PRINCIPLES.md) | Principles — DATABASE.Electronics-Emoji |
 <!-- /wiki:index -->

@@ -4,7 +4,7 @@ Each principle with the code that keeps it. Ecosystem rules: the APK.audio root'
 
 | Principle | Kept by |
 |---|---|
-| **One symbol, one file, one source.** Each SVG is written once in `symbols/<name>.js`; the gallery, the proposal and the PNGs are all derived from `symbols/index.js`. | `gallery.htm:42`, `index.html:455` (`import icons from './symbols/index.js'`); `renderPNG.py:79` `parse()` |
+| **One symbol, one file, one source.** Each SVG is written once in `symbols/<name>.js`; the gallery, the proposal and the PNGs are all derived from `symbols/index.js`. | `gallery.htm:44`, `index.html:453` (`import icons from './symbols/index.js'`); `renderPNG.py:81` `parse()` |
 | **A derived name, computed the same way twice.** A PNG path is a slug of `name` + `category`; the Python and JS `slug()` must agree. | `symbols_contract.py` `slug()` (renderPNG.py) and `symbols/slug.js` (index.html); `check.py` fails if they disagree |
 | **The second claimant stands down and verifies.** A second `server.py` asks the port's holder for `symbols/index.js` and defers if the bytes match; it never kills it. Root: `Doctrine/readme.The second claimant stands down and verifies.md`. | `server.py:48` `probe_incumbent()`, `server.py:74` `_defer_to_incumbent()` |
 | **Never raise on the failure path.** `probe_incumbent()` swallows every error and answers False. | `server.py:48–65` |
